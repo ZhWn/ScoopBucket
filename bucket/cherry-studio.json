@@ -1,20 +1,20 @@
 {
-    "version": "2.2.3",
+    "version": "2.2.5",
     "description": "A desktop client that supports for multiple LLM providers.",
     "homepage": "https://cherry-ai.com",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.3/Cherry-Studio-2.2.3-win-x64-setup.exe#/dl.7z",
-            "hash": "95d32c330c14fddadf1223eb754ba521ff548780b820527c6846499f7e5dead7",
+            "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.5/Cherry-Studio-2.2.5-win-x64-setup.exe#/dl.7z",
+            "hash": "0a6625fddc66604a3934137ca5d6760e79a24400ff7d34019eb8905952a877ad",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\Unintall*\" -Recurse"
             ]
         },
         "arm64": {
-            "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.3/Cherry-Studio-2.2.3-win-arm64-setup.exe#/dl.7z",
-            "hash": "fd293cff8f27616a1c8427eb3f9a961cbf21cde4bf70e9c7da3e6309370567e6",
+            "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.5/Cherry-Studio-2.2.5-win-arm64-setup.exe#/dl.7z",
+            "hash": "77e54ba5722cd8598dc1b95ea24ae8437bf47cd6b3b30c3e54d87a6526129d88",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-arm64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\Unintall*\" -Recurse"
